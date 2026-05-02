@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/student-management-system/static/css/main.e8f0729d.css",
+    "main.js": "/student-management-system/static/js/main.e94ad7f1.js",
+    "static/js/453.22d3aff5.chunk.js": "/student-management-system/static/js/453.22d3aff5.chunk.js",
+    "index.html": "/student-management-system/index.html",
+    "main.e8f0729d.css.map": "/student-management-system/static/css/main.e8f0729d.css.map",
+    "main.e94ad7f1.js.map": "/student-management-system/static/js/main.e94ad7f1.js.map",
+    "453.22d3aff5.chunk.js.map": "/student-management-system/static/js/453.22d3aff5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e8f0729d.css",
+    "static/js/main.e94ad7f1.js"
+  ]
+}
